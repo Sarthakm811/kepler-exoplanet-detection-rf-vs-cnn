@@ -76,7 +76,7 @@ Expected run time is about 15 minutes on a CPU (no GPU needed). Most of it is th
 If you use this work, please cite:
 
 ```
-[Your Name]. [Paper title]. [Venue or arXiv ID], [Year].
+[Sarthak Mahajan]. [Evaluating a Random Forest and a 1D CNN for Exoplanet Transit Detection in Kepler Light Curves under Severe Class Imbalance]. [Venue or arXiv ID], [2026].
 ```
 
 ## License
